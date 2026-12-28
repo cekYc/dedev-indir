@@ -7,7 +7,7 @@ Arkadaşlarınla aynı proje üzerinde **canlı** çalışmak için Windows uygu
 eklentisi. Sunucu yok, hesap yok: projeyi paylaşan kişinin bilgisayarı oturumu yönetir,
 diğerleri tek seferlik bir kodla doğrudan ona bağlanır.
 
-> Bu repo yalnızca indirme ve kullanım belgeleri içindir; uygulamanın kaynak kodu burada yer almaz.
+> Bu repo yalnızca indirme ve kullanım belgeleri içindir; uygulamanın kaynak kodu ayrı bir repodadır.
 
 ## İndir
 
@@ -59,3 +59,8 @@ yeniden aç; durum çubuğunda **Dedev** görünür. Eklentinin çalışması i�
 - Windows 10 veya 11. Ayrıca bir şey kurmak gerekmez.
 - Oturumdaki herkes aynı Dedev sürümünü kullanmalı.
 - Oturum, paylaşan kişinin Dedev'i açık olduğu sürece sürer.
+
+## Lisans
+
+Dedev [MIT lisansıyla](LICENSE) dağıtılır. `Dedev.exe` içindeki diğer yazılımlar (LGPLv3 lisanslı
+pystray dahil) için: [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
